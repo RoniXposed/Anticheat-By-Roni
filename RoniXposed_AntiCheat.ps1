@@ -146,7 +146,7 @@ function Start-RoniXposed {
     Write-Host '  Opening RoniXposed Discord, press Accept Invite to join...' -ForegroundColor Cyan
     Start-Process $Discord
 
-    $admin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole('Administrator')
+    $admin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
     if (-not $admin) { Write-Host '  Run as Administrator.' -ForegroundColor Red; Read-Host '  Press Enter'; return }
 
     Write-Host '  Scans processes, emulator DLLs, drivers, Defender exclusions, event logs, ADB,'
