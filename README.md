@@ -24,4 +24,5 @@ Verify the file: `Get-FileHash .\RoniXposed_AntiCheat.ps1` must match the SHA-25
 Basic checks only. A flag is not proof of cheating, and a PASS is not proof of clean play.
 
 ## Credits
-Made by RoniXposed. Idea inspired by the UN-PC-Check project.
+Made by RoniXposed
+
